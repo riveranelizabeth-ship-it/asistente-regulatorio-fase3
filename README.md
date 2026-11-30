@@ -41,7 +41,7 @@ Este repositorio concentra el código, los resultados, las evidencias y la docum
 - [PDF del portafolio](documentaci%C3%B3n/03_Portafolio_Tecnico_Estrategico.pdf)
 - [Entrevista profesional grabada (PPTX)](https://drive.google.com/file/d/1WY4ugscpgksRHkoYRobdPnCRsxNl0cPZ/view?usp=sharing)
 
-La presentación grabada se conserva en formato PowerPoint conforme a la indicación del profesor. Por su tamaño (603.4 MB), se recomienda descargarla desde Google Drive y reproducirla en Microsoft PowerPoint con las narraciones e intervalos grabados.
+La entrevista fue generada en formato PowerPoint, por su tamaño (603.4 MB), es necesario descargarla desde Google Drive y reproducirla en Microsoft PowerPoint.
 
 ### Índice de contenido
 
