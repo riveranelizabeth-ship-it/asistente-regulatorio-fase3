@@ -3,7 +3,7 @@
 
 **Autora: Elizabeth Rivera Noguez**
 
-**Universidad Tecmilenio | Maestría en Inteligencia Artificial | Gestión de proyectos de inteligencia artificial**
+**Universidad Tecmilenio | Master en Inteligencia Artificial | Gestión de proyectos de inteligencia artificial**
 
 ## Introducción y conclusiones ejecutivas
 
