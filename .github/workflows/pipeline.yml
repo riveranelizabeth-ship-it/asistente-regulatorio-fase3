@@ -1,0 +1,118 @@
+name: Pipeline MLOps - Asistente Regulatorio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validacion:
+    name: Entrenamiento y validacion
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obtener codigo fuente
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.5'
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements_v2.txt
+          pip install pytest==8.3.4 httpx==0.28.1
+
+      - name: Validar sintaxis
+        run: |
+          python -m py_compile app_v2.py
+          python -m py_compile entrenar_modelo_v2.py
+
+      - name: Entrenar modelo v2
+        run: python entrenar_modelo_v2.py
+
+      - name: Ejecutar pruebas automatizadas
+        run: |
+          python -m pytest test_app_v2.py test_app_v2_ampliado.py test_datos_modelo_v2.py -v --junitxml=reporte_pruebas.xml
+
+      - name: Versionar artefactos
+        run: |
+          echo "$GITHUB_SHA" > resultados_v2/version.txt
+          sha256sum resultados_v2/modelo_regulatorio_v2.pkl > resultados_v2/checksum.sha256
+
+      - name: Publicar modelo y resultados
+        uses: actions/upload-artifact@v4
+        with:
+          name: modelo-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            resultados_v2/
+            reporte_pruebas.xml
+          retention-days: 30
+
+  despliegue:
+    name: Docker y despliegue simulado
+    needs: validacion
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obtener codigo fuente
+        uses: actions/checkout@v4
+
+      - name: Recuperar modelo validado
+        uses: actions/download-artifact@v4
+        with:
+          name: modelo-v2-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Verificar integridad del modelo
+        run: sha256sum -c resultados_v2/checksum.sha256
+
+      - name: Construir imagen Docker
+        run: |
+          docker build -f Dockerfile.v2 -t asistente-regulatorio:${GITHUB_SHA} .
+
+      - name: Desplegar contenedor
+        run: |
+          docker run -d --name asistente-v2 -p 8001:8001 asistente-regulatorio:${GITHUB_SHA}
+
+      - name: Verificar disponibilidad
+        run: |
+          curl --fail --retry 15 --retry-delay 2 --retry-connrefused http://localhost:8001/salud
+
+      - name: Validar prediccion real
+        run: |
+          curl --fail --silent --show-error \
+            -X POST http://localhost:8001/evaluar \
+            -H "Content-Type: application/json" \
+            -d '{"descripcion":"Contratacion digital de creditos bancarios mediante biometria facial, firma electronica y decisiones automatizadas de inteligencia artificial."}' \
+            > prediccion.json
+          python -c "import json; assert json.load(open('prediccion.json'))['riesgo_identificado'] == 'Alto'"
+
+      - name: Verificar monitoreo
+        run: |
+          curl --fail --silent --show-error http://localhost:8001/metricas > monitoreo.json
+          python -c "import json; assert json.load(open('monitoreo.json'))['solicitudes'] >= 1"
+
+      - name: Recuperar registros de auditoria
+        if: always()
+        run: docker logs asistente-v2 > auditoria.log 2>&1
+
+      - name: Publicar evidencias operativas
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-operativas-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            prediccion.json
+            monitoreo.json
+            auditoria.log
+
+      - name: Finalizar despliegue simulado
+        if: always()
+        run: docker rm -f asistente-v2
