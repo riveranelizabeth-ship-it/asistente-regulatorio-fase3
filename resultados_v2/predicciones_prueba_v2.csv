@@ -1,0 +1,13 @@
+descripcion,esperado,obtenido
+Apertura remota de cuentas con verificación biométrica de identidad,Alto,Alto
+Contratación de productos bancarios por un canal digital nuevo,Alto,Alto
+Implementación de un sistema de identificación digital con biometría de voz,Alto,Alto
+Implementación de onboarding digital con tratamiento de datos biométricos,Alto,Alto
+Ajuste de los límites configurables de alertas de operaciones existentes,Medio,Medio
+Implementación de un aviso adicional al registrar beneficiarios de transferencias,Medio,Alto
+Nuevo filtro para consultar historial de transferencias y exportar resultados,Medio,Medio
+Integración de un segundo paso de confirmación en solicitudes de servicio existentes,Medio,Medio
+Rediseño visual de la pantalla de saldos sin modificar funcionalidades,Bajo,Bajo
+Optimización de contraste de colores para accesibilidad visual,Bajo,Medio
+Reemplazo de imágenes decorativas en una campaña institucional,Bajo,Bajo
+Reorganización de secciones del portal público sin recopilar nuevos datos,Bajo,Bajo
