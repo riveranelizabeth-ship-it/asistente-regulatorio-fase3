@@ -13,7 +13,7 @@ permissions:
 jobs:
   validacion:
     name: Entrenamiento y validacion
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Obtener codigo fuente
@@ -59,7 +59,7 @@ jobs:
   despliegue:
     name: Docker y despliegue simulado
     needs: validacion
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Obtener codigo fuente
