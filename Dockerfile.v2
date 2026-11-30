@@ -1,0 +1,10 @@
+FROM python:3.13.5-slim
+WORKDIR /app
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
+COPY requirements_v2.txt .
+RUN python -m pip install --no-cache-dir -r requirements_v2.txt
+COPY app_v2.py .
+COPY resultados_v2/modelo_regulatorio_v2.pkl resultados_v2/modelo_regulatorio_v2.pkl
+EXPOSE 8001
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s CMD python -c "import json, urllib.request; assert json.load(urllib.request.urlopen('http://127.0.0.1:8001/salud', timeout=3))['estado'] == 'disponible'"
+CMD ["python", "-m", "uvicorn", "app_v2:app", "--host", "0.0.0.0", "--port", "8001"]
