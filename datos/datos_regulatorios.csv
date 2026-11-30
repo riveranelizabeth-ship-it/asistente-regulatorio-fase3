@@ -1,0 +1,61 @@
+﻿descripcion,complejidad,particion
+Contratación de crédito personal completamente digital con firma electrónica y biometría,Alto,entrenamiento
+Nuevo modelo de inteligencia artificial que decide automáticamente la aprobación de créditos,Alto,entrenamiento
+Intercambio de información de cuentas bancarias con terceros mediante APIs y consentimiento,Alto,entrenamiento
+Apertura remota de cuentas con verificación biométrica de identidad,Alto,prueba
+Lanzamiento de un producto de crédito con condiciones contractuales nuevas,Alto,entrenamiento
+Automatización de decisiones de bloqueo de cuentas por alertas de fraude,Alto,entrenamiento
+Implementación de reconocimiento facial para autorizar transferencias de alto valor,Alto,entrenamiento
+Compartición de datos financieros con agregadores externos a través de APIs,Alto,entrenamiento
+Contratación de productos bancarios por un canal digital nuevo,Alto,prueba
+Implementación de un motor de IA que determina límites de crédito sin revisión humana,Alto,entrenamiento
+Migración de datos personales sensibles a un proveedor externo para análisis automatizado,Alto,entrenamiento
+Integración con una fintech para ofrecer préstamos dentro de una plataforma de comercio,Alto,entrenamiento
+Nuevo servicio de transferencias internacionales en la aplicación bancaria,Alto,entrenamiento
+Implementación de un sistema de identificación digital con biometría de voz,Alto,prueba
+Emisión de un nuevo producto financiero con contratación y documentación electrónica,Alto,entrenamiento
+Acceso de terceros autorizados a movimientos de cuentas mediante interfaces de programación,Alto,entrenamiento
+Nuevo esquema de originación de crédito con validación automática de identidad,Alto,entrenamiento
+Aplicación de modelos predictivos a decisiones automatizadas sobre productos financieros,Alto,entrenamiento
+Implementación de onboarding digital con tratamiento de datos biométricos,Alto,prueba
+Cambio integral del proceso de contratación y aceptación de condiciones de productos bancarios,Alto,entrenamiento
+Incorporación de notificaciones automáticas por correo para movimientos de cuentas existentes,Medio,entrenamiento
+Actualización del flujo de recuperación de contraseña en la banca móvil,Medio,entrenamiento
+Nuevo control opcional para bloquear temporalmente tarjetas desde la aplicación,Medio,entrenamiento
+Ajuste de los límites configurables de alertas de operaciones existentes,Medio,prueba
+Incorporación de una confirmación adicional antes de transferencias nacionales,Medio,entrenamiento
+Actualización del texto de consentimiento en una funcionalidad ya existente,Medio,entrenamiento
+Modificación de los mensajes informativos de autenticación de usuarios,Medio,entrenamiento
+Nueva pantalla para consultar comisiones vigentes sin modificar sus importes,Medio,entrenamiento
+Implementación de un aviso adicional al registrar beneficiarios de transferencias,Medio,prueba
+Optimización del proceso de actualización de datos de contacto del cliente,Medio,entrenamiento
+Incorporación de una opción para descargar comprobantes de operaciones existentes,Medio,entrenamiento
+Actualización de reglas de envío de avisos de movimientos bancarios,Medio,entrenamiento
+Mejora del flujo de confirmación de operaciones con mecanismos de seguridad existentes,Medio,entrenamiento
+Nuevo filtro para consultar historial de transferencias y exportar resultados,Medio,prueba
+Configuración de preferencias de comunicación de productos ya contratados,Medio,entrenamiento
+Incorporación de un recordatorio de vencimiento de pagos de créditos existentes,Medio,entrenamiento
+Ajuste del procedimiento para reportar una tarjeta extraviada desde la aplicación,Medio,entrenamiento
+Actualización de pantallas para modificar el correo electrónico registrado,Medio,entrenamiento
+Integración de un segundo paso de confirmación en solicitudes de servicio existentes,Medio,prueba
+Automatización de avisos sobre cambios de estado de solicitudes ya autorizadas,Medio,entrenamiento
+Cambio de colores e iconos en la página de inicio de la aplicación bancaria,Bajo,entrenamiento
+Actualización de fotografías institucionales en el portal público,Bajo,entrenamiento
+Corrección de errores ortográficos en contenido educativo financiero,Bajo,entrenamiento
+Rediseño visual de la pantalla de saldos sin modificar funcionalidades,Bajo,prueba
+Reorganización del menú de ayuda sin alterar productos ni procesos,Bajo,entrenamiento
+Actualización del logotipo en el sitio web informativo,Bajo,entrenamiento
+Mejora de tipografía en la sección de preguntas frecuentes,Bajo,entrenamiento
+Incorporación de ilustraciones en una guía pública de ahorro,Bajo,entrenamiento
+Optimización de contraste de colores para accesibilidad visual,Bajo,prueba
+Corrección de enlaces rotos en páginas informativas públicas,Bajo,entrenamiento
+Cambio de orden de tarjetas visuales en el inicio de la app sin nuevas funciones,Bajo,entrenamiento
+Actualización del calendario de publicaciones de educación financiera,Bajo,entrenamiento
+Mejora de diseño de botones informativos sin modificar su comportamiento,Bajo,entrenamiento
+Reemplazo de imágenes decorativas en una campaña institucional,Bajo,prueba
+Adaptación del diseño responsivo de una página informativa,Bajo,entrenamiento
+Actualización del texto de bienvenida sin cambiar condiciones contractuales,Bajo,entrenamiento
+Incorporación de un modo oscuro exclusivamente visual en la aplicación,Bajo,entrenamiento
+Mejora del espaciado de textos en pantallas de consulta existentes,Bajo,entrenamiento
+Reorganización de secciones del portal público sin recopilar nuevos datos,Bajo,prueba
+Corrección del formato de fechas en una vista informativa sin alterar operaciones,Bajo,entrenamiento
