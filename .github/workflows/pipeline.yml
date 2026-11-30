@@ -83,7 +83,13 @@ jobs:
 
       - name: Verificar disponibilidad
         run: |
-          curl --fail --retry 15 --retry-delay 2 --retry-connrefused http://localhost:8001/salud
+          curl --fail --silent --show-error \
+            --retry 30 \
+            --retry-all-errors \
+            --retry-delay 2 \
+            --connect-timeout 5 \
+            --max-time 10 \
+            http://127.0.0.1:8001/salud
 
       - name: Validar prediccion real
         run: |
